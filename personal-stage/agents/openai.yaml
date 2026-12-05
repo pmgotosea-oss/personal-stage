@@ -1,0 +1,4 @@
+interface:
+  display_name: "个人主场"
+  short_description: "根据个人经历生成精致、可交互的简历与作品网站，自动补齐人物和项目视觉素材"
+  default_prompt: "使用 $personal-stage，根据我提供的简历制作个人网站；没有照片时使用默认人物，缺少项目图片时按内容制作，完成后给我可运行的网站与预览。"

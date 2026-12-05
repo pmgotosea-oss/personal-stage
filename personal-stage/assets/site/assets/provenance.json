@@ -1,0 +1,12 @@
+{
+  "hero-art.png": {
+    "source": "Built-in image generation, original asset created for the personal-stage visual prototype",
+    "content": "Fictional adult figure in a burgundy suit with laptop and office furniture; transparent background",
+    "usage": "Bundled default visual figure; not a photograph of the website owner"
+  },
+  "fonts": {
+    "source": "https://github.com/google/fonts/tree/main/ofl",
+    "families": ["Barlow Condensed", "Caveat"],
+    "licenseFiles": ["fonts/BarlowCondensed-OFL.txt", "fonts/Caveat-OFL.txt"]
+  }
+}
