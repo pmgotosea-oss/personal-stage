@@ -1,4 +1,4 @@
-# 个人主场 · Personal Stage
+# 个人网站 · Personal Stage
 
 **把你的经历，变成值得打开的网站。**
 
