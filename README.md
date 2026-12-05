@@ -11,7 +11,7 @@
 没有个人照片和项目截图，请使用默认人物，并按项目内容制作配图。
 ```
 
-![个人主场：人物、大字姓名与悬挂身份卡组成的首屏](docs/images/desktop-home.png)
+<img width="1366" height="768" alt="desktop-home" src="https://github.com/user-attachments/assets/dacfec09-b8d3-4045-bc18-9dcddcc20534" />
 
 *当前模板的桌面验证画面。人物为默认视觉形象，姓名、履历与成果数字均为模拟演示内容。*
 
@@ -26,7 +26,8 @@
 - **随时回到阅读。** “关于我”与“完整简历”保留完整信息。手机采用纵向布局，支持键盘操作与系统减少动态效果偏好。
 - **根据材料调整。** 项目少就少展示，没有项目就保留个人介绍与经历阅读；没有数字成果时使用事实性描述。
 
-![个人主场：电脑承载项目画面，配合项目叙述、成果与切换入口](docs/images/desktop-project.png)
+<img width="1366" height="768" alt="desktop-project" src="https://github.com/user-attachments/assets/cf12e50d-fe24-45af-91c9-5a05bcfa09fd" />
+
 
 *当前模板按模拟项目内容生成的概念画面。更细致的产品界面、摄影与作品展示，需要 Agent 根据项目继续制作和检查。*
 
